@@ -1,0 +1,47 @@
+{
+  "name": "Mayhemz",
+  "manufacturer": "GreasyCratez",
+  "author": "GreasyCratez",
+  "version": "0.2.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Mhmz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "MAYHEMZ",
+  "knobs": [
+    {
+      "parameter": 5,
+      "label": "X"
+    },
+    {
+      "parameter": 6,
+      "label": "Y"
+    },
+    {
+      "parameter": 4,
+      "label": "Depth"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 1,
+      "label": "Effect"
+    },
+    {
+      "parameter": 8,
+      "label": "Hold"
+    },
+    {
+      "parameter": 7,
+      "label": "Tail"
+    }
+  ],
+  "file32": "VST/mayhemz-arm32.so",
+  "file64": "VST/mayhemz-arm64.so",
+  "description": "A touch pad full of effects. Slide a finger over the light pad and up to three of 31 effects follow it at once: filters, echoes, loops, slicers, grains, a brake, reverbs, a vocoder and synths, locked to the song. Hold keeps the sound, Motion records your finger and loops it, the Tail echoes away when you let go, and eight memories recall whole setups with one tap.",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

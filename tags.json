@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "mayhemz",
+  "kind": "effect",
+  "style": "multi-fx",
+  "family": "Multi",
+  "tags": ["performance", "looper", "filter", "delay", "glitch", "vocoder", "tempo-sync"],
+  "clap": ["audio-effect", "multi-effects", "filter", "delay", "glitch", "stereo"],
+  "vst3": "Fx|Modulation"
+}
